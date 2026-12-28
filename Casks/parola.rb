@@ -1,6 +1,6 @@
 cask "parola" do
-  version "1.1.0"
-  sha256 "8cb41b92fef814c753d2768d292093df2b98041cbd004fee378ed8e24f849e0a"
+  version "1.2.0"
+  sha256 "0110ebb4b9c35b7ae2d08fd27c846c2ea835bc582d5eddcb69e352071a0585e5"
 
   url "https://github.com/stefanovalloncini/Parola/releases/download/v#{version}/Parola-#{version}.dmg"
   name "Parola"
